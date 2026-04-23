@@ -1,0 +1,31 @@
+{
+  "qq_number": "3959609497",
+  "group_number": "1095803862",
+  "updated_at": "2026-04-23T15:52:39.031964",
+  "skins": [
+    {
+      "name": "：Rococorelics♡*-闷",
+      "file": "Rococorelics-闷.bdi",
+      "thumb": "Rococorelics-闷.bdi_py_26_light_thumb.png",
+      "full": "Rococorelics-闷.bdi_py_26_light.png"
+    },
+    {
+      "name": "：Rococorelics♡*-脆",
+      "file": "Rococorelics-脆.bdi",
+      "thumb": "Rococorelics-脆.bdi_py_26_light_thumb.png",
+      "full": "Rococorelics-脆.bdi_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "Rococorelics-脆.bds",
+      "thumb": "Rococorelics-脆.bds_py_26_light_thumb.png",
+      "full": "Rococorelics-脆.bds_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "Rococorelics-闷.bds",
+      "thumb": "Rococorelics-闷.bds_py_26_light_thumb.png",
+      "full": "Rococorelics-闷.bds_py_26_light.png"
+    }
+  ]
+}
